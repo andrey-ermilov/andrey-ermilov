@@ -1,4 +1,10 @@
-## Hi there 👋
+## Tech Stack
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-deep%20learning-lightgrey)
+![Pandas](https://img.shields.io/badge/Pandas-data%20analysis-lightgrey)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-blue)
+![Power%20BI](https://img.shields.io/badge/Power%20BI-analytics-yellow)
+![Docker](https://img.shields.io/badge/Docker-containerization-blue)
 
 <!--
 **andrey-ermilov/andrey-ermilov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
